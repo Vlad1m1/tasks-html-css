@@ -1,0 +1,44 @@
+body {
+  font-family: "Times New Roman", serif;
+}
+
+.container {
+  width: 800px;
+  margin: 0 auto;
+}
+
+.block {
+  margin: 0 0 20px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.block h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.block p {
+  margin-bottom: 15px;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.more {
+  display: block;
+  text-align: right;
+  color: #FFF;
+  background-color: #4a6ea9;
+  width: fit-content;
+  margin: 15px 0 0 auto;
+  padding: 8px 15px;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.more:hover {
+  background-color: #405d97;
+  transition: background-color 0.2s;
+}

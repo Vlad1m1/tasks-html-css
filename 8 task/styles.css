@@ -1,0 +1,39 @@
+body {
+  background-color: #fbfbfb;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  font-family: "Times New Roman", serif;
+  font-size: 20px;
+  margin-top: 0;
+}
+
+.container {
+  margin: 0 auto;
+  width: 500px;
+}
+
+.container a {
+  display: block;
+  text-align: right;
+  font-family: "Times New Roman", serif;
+  color: #0066cc;
+  text-decoration: none;
+}
+
+.container a:hover {
+  text-decoration-line: underline;
+}
+
+.container p {
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.block {
+  background-color: #fff;
+  padding: 20px;
+  margin: 0 0 20px;
+  border: 1px solid #ddd;
+}
